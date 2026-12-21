@@ -19,7 +19,7 @@ install_requirements = [
     "typer==0.16.0",
     "typing_extensions==4.14.1",
     "opensearch-py==3.0.0",
-    "requests==2.32.4",
+    "requests==2.33.0",
     "requests-aws4auth==1.3.1",
     "boto3==1.39.8",
     "beautifulsoup4==4.13.4",
