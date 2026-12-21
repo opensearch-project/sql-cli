@@ -11,7 +11,7 @@ install_requirements = [
     "markdown-it-py==3.0.0",
     "mdurl==0.1.2",
     "prompt_toolkit==3.0.51",
-    "Pygments==2.19.2",
+    "Pygments==2.20.0",
     "pyfiglet==1.0.3",
     "PyYAML==6.0.2",
     "rich==14.0.0",
